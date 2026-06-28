@@ -1,0 +1,4 @@
+option('enable_holyc',
+  type : 'boolean',
+  value : false,
+  description : 'Enable building select HolyC (.hc) sources (experimental, opt-in)')
